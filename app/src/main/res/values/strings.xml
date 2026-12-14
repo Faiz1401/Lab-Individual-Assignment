@@ -58,7 +58,7 @@
     <string name="detail_edit_hint">Change the month, units or rebate and tap Update. Charges are recalculated automatically.</string>
 
     <!-- About page: replace the values below with your own details -->
-    <string name="about_name">Your Full Name</string>
+    <string name="about_name">MUHAMMAD FAIZ BIN ABD RAZAK</string>
     <string name="about_student_id">Student ID: 2023911655</string>
     <string name="about_course">ICT602 – Mobile Technology and Development</string>
     <string name="about_description">KiraWatt estimates your monthly electricity bill using the tiered block rates, applies your rebate, and keeps every result in a local SQLite database so you can review, edit or delete it later – fully offline.</string>
@@ -67,8 +67,8 @@
     <string name="about_howto_title">How to use this app</string>
     <string name="about_howto">1. On the home page choose the Month from the drop-down list.\n\n2. Type the electricity units used in kWh (minimum 1, maximum 1000).\n\n3. Move the slider to select the rebate percentage (0% – 5%).\n\n4. Tap Calculate. The Total charges and Final cost after rebate appear on the same page.\n\n5. Tap Save to database to store the record. If the month already exists you will be asked whether to replace it.\n\n6. Tap View saved bills (or the history icon in the title bar) to open the list of months and final costs.\n\n7. Tap any item in the list to open its details page, where you can edit the month, units or rebate and tap Update, or tap Delete to remove it.</string>
     <string name="about_website_title">Application website</string>
-    <string name="about_website_url">https://github.com/your-username/Lab-Individual-Assignment</string>
-    <string name="about_copyright">© 2026 Your Full Name. All rights reserved.\nDeveloped for ICT602 Individual Assignment.</string>
+    <string name="about_website_url">https://github.com/Faiz1401/Lab-Individual-Assignment</string>
+    <string name="about_copyright">© 2026 MUHAMMAD FAIZ BIN ABD RAZAK. All rights reserved.\nDeveloped for ICT602 Individual Assignment.</string>
     <string name="about_version">Version 1.0</string>
     <string name="about_photo_desc">Student photo</string>
 </resources>
